@@ -1,0 +1,25 @@
+# Kernel module build artifacts
+*.o
+*.ko
+*.mod
+*.mod.c
+*.mod.o
+*.symvers
+*.order
+.*.cmd
+.tmp_versions/
+Module.symvers
+modules.order
+
+# Verilator build output
+obj_dir*/
+
+# Compiled binaries
+accel_sim
+accel_driver
+test_client2
+benchmark
+
+# Editor backup files
+*.save
+*~
